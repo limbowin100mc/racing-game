@@ -8,6 +8,10 @@ Six sports cars and five big tracks: coast, night city, beach, forest and a volc
 
 ### [Part 1 (1.9 GB)](https://github.com/limbowin100mc/racing-game/releases/download/v0.1/Racing_part1.zip) and [Part 2 (1.3 GB)](https://github.com/limbowin100mc/racing-game/releases/download/v0.1/Racing_part2.zip)
 
+<!--s-->
+> **The files are still being uploaded. If a link says Not Found, please try again later.**
+<!--e-->
+
 You need **both**. Windows 10 or 11, 64-bit. The game needs about 3.5 GB of space, and about 7 GB while you are unpacking it.
 
 | | |
